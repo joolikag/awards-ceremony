@@ -88,3 +88,4 @@ CREATE INDEX IF NOT EXISTS idx_vote_records_user_id ON vote_records(user_id);
 CREATE INDEX IF NOT EXISTS idx_vote_records_poll_id ON vote_records(poll_id);
 CREATE INDEX IF NOT EXISTS idx_users_voted ON users(voted);
 
+

@@ -55,3 +55,4 @@ export function getUserVotedNomineeId(
   return vote ? vote.nomineeId : null;
 }
 
+

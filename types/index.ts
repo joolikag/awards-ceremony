@@ -35,3 +35,4 @@ export interface VoteResult {
   voteCount: number; // 투표 횟수
 }
 
+

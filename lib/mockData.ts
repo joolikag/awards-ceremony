@@ -71,3 +71,4 @@ export const mockVotes: Vote[] = [
 // 현재 로그인한 사용자 (임시)
 export const currentUser: User = mockUsers[0]; // 김철수 (vote_weight: 1)
 
+
